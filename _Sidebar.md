@@ -14,3 +14,6 @@
 - [mkfile](mkfile)
 - [rmdir](rmdir)
 - [rmfile](rmfile)
+
+# Example
+- [Example](Example)
