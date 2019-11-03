@@ -2,24 +2,18 @@ After the info section, you can have as many individual scripts in your file as 
 
 Here is an example of a script file that will download a file and then delete it
 ```json
-{
-    "info": {
-        "title": "Download & Delete",
-        "description": "Download a file and then delete it",
-        "version": "1"
+"Download & Delete": [
+    {
+        "type": "downloadFile",
+        "file": "https://github.com/Universal-Team/extras/raw/master/builds/LeafEdit/LeafEdit.3dsx",
+        "output": "sdmc:/LeafEdit.3dsx",
+        "message": "Downloading LeafEdit.3dsx"
     },
-    "Download & Delete": [
-        {
-            "type": "downloadFile",
-            "file": "https://github.com/Universal-Team/extras/raw/master/builds/LeafEdit/LeafEdit.3dsx",
-            "output": "sdmc:/LeafEdit.3dsx",
-            "message": "Downloading LeafEdit.3dsx"
-        },
-        {
-            "type": "deleteFile",
-            "file": "sdmc:/LeafEdit.3dsx",
-            "message": "Deleting LeafEdit.3dsx"
-        }
-    ]
-}
+    {
+        "type": "deleteFile",
+        "file": "sdmc:/LeafEdit.3dsx",
+        "message": "Deleting LeafEdit.3dsx"
+    }
+]
 ```
+Note that scripts are json arrays and thus are a name followed by **square brackets** with the functions inside surrounded by **curly brackets**
