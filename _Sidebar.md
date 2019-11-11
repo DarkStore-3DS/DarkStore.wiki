@@ -13,7 +13,7 @@
 - [mkdir](mkdir)
 - [mkfile](mkfile)
 - [rmdir](rmdir)
-- [rmfile](rmfile)
+- [deleteFile](deleteFile)
 
 # Example
 - [Example](Example)
