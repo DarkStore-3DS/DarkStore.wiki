@@ -18,7 +18,7 @@ You can find an example for a folder here:
 			"message": "Extracting SpriteSheets... please wait."
 		}
 ```
-<sup>*Note that the input and output folders **must** end in a `/`*</sup>
+<sup>*Note that the output folders **must** end in a `/`*</sup>
 
 and an example for a file here:
 ```json
