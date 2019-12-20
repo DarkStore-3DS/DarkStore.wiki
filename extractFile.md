@@ -13,7 +13,7 @@ You can find an example for a folder here:
 		{
 			"type": "extractFile",
 			"file": "/Spritesheets.zip",
-			"input": "/",
+			"input": "",
 			"output": "/LeafEdit/",
 			"message": "Extracting SpriteSheets... please wait."
 		}
