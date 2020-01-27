@@ -25,7 +25,7 @@ and an example for a file here:
 		{
 			"type": "extractFile",
 			"file": "/LeafEdit.7z",
-			"input": "/LeafEdit.3dsx",
+			"input": "LeafEdit.3dsx",
 			"output": "/3ds/LeafEdit.3dsx",
 			"message": "Extracting SpriteSheets... please wait."
 		}
