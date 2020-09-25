@@ -14,7 +14,13 @@
   - [mkdir](mkdir)
   - [mkfile](mkfile)
   - [rmdir](rmdir)
+  - [copy](copy)
+  - [move](move)
   - [deleteFile](deleteFile)
+  - [promptMessage](promptMessage)
+  - [timeMsg](timeMsg)
+  - [saveConfig](saveConfig)
+  - [bootTitle](bootTitle)
 
 ### Examples
 - [Script](script-example)
