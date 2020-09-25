@@ -19,7 +19,6 @@
   - [deleteFile](deleteFile)
   - [promptMessage](promptMessage)
   - [timeMsg](timeMsg)
-  - [saveConfig](saveConfig)
   - [bootTitle](bootTitle)
 
 ### Examples
