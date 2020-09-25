@@ -7,8 +7,7 @@
 - [Info section](info-section)
 - [Scripts](scripts)
 
-**Functions**
-- [Functions](functions)
+**[Functions](functions)**
 - [downloadFile](downloadFile)
 - [downloadRelease](downloadRelease)
 - [extractFile](extractFile)
