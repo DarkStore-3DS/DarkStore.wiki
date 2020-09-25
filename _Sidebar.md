@@ -1,11 +1,11 @@
 ### UniStore
-- [UniStore](unistore)
+- [storeInfo](storeInfo)
+- [storeContent](storeContent)
+
 
 ### Scripts
-- [Scripts](scripts)
-
-**Info**
 - [Info section](info-section)
+- [Scripts](scripts)
 
 **Functions**
 - [Functions](functions)
