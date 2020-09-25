@@ -3,6 +3,7 @@
 - [storeContent](storeContent)
   - [Info](script-info-(unistore))
   - [Scripts](scripts-(unistore))
+- [Sprite sheet](sprite-sheet)
 
 ### Scripts
 - [Info section](info-section)
