@@ -1,21 +1,20 @@
 ### UniStore
 - [storeInfo](storeInfo)
 - [storeContent](storeContent)
-
+  - [Info](info-unistore)
+  - [Scripts](scripts-unistore)
 
 ### Scripts
 - [Info section](info-section)
 - [Scripts](scripts)
-
-**[Functions](functions)**
-- [downloadFile](downloadFile)
-- [downloadRelease](downloadRelease)
-- [extractFile](extractFile)
-- [installCia](installCia)
-- [mkdir](mkdir)
-- [mkfile](mkfile)
-- [rmdir](rmdir)
-- [deleteFile](deleteFile)
+  - [downloadFile](downloadFile)
+  - [downloadRelease](downloadRelease)
+  - [extractFile](extractFile)
+  - [installCia](installCia)
+  - [mkdir](mkdir)
+  - [mkfile](mkfile)
+  - [rmdir](rmdir)
+  - [deleteFile](deleteFile)
 
 ### Examples
 - [Script](script-example)
