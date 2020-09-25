@@ -1,11 +1,14 @@
-**Info**
-- [Info section](Info-section)
+### UniStore
+- [UniStore](unistore)
 
-**Scripts**
-- [Scripts](Scripts)
+### Scripts
+- [Scripts](scripts)
+
+**Info**
+- [Info section](info-section)
 
 **Functions**
-- [Functions](Functions)
+- [Functions](functions)
 - [downloadFile](downloadFile)
 - [downloadRelease](downloadRelease)
 - [extractFile](extractFile)
@@ -15,6 +18,6 @@
 - [rmdir](rmdir)
 - [deleteFile](deleteFile)
 
-**Examples**
+### Examples
 - [Script](script-example)
 - [UniStore](unistore-example)
