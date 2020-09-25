@@ -28,8 +28,8 @@ All UniStores must have one `storeInfo`, this tells Universal-Updater informatio
     "outlineLight": "#f00000",
     "textDark": "#ffffff",
     "textLight": "#000000",
-    "version": 2
-    "revision": 60,
+    "version": 2,
+    "revision": 60
 }
 ```
 
