@@ -2,7 +2,7 @@ The Function `extractFile` contains 4 Parameters.
 
 `file` -> The Path to the Archive.
 
-`input` -> What exactly in the Archive should be extracted?
+`input` -> What exactly in the Archive should be extracted? This will be parsed as a RegExp
 
 `output` -> Where should it be extracted?
 
