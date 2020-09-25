@@ -1,8 +1,8 @@
 ### UniStore
 - [storeInfo](storeInfo)
 - [storeContent](storeContent)
-  - [Info](info-unistore)
-  - [Scripts](scripts-unistore)
+  - [Info](script-info-(unistore))
+  - [Scripts](scripts-(unistore))
 
 ### Scripts
 - [Info section](info-section)
