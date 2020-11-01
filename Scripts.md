@@ -1,4 +1,4 @@
-After the `info` section you can have as many scripts as you want for each app, the consist of a name, then an array of functions, for info on functions see under the `Scripts` bullet of the `Scripts` section
+After the `info` section you can have as many scripts as you want for each app, they consist of a name, then an array of functions, for info on functions see the pages below this one in the sidebar.
 
 ```json
 "Download Universal-Updater.cia": [
