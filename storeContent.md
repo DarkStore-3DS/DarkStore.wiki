@@ -14,7 +14,7 @@ Each UniStore must also have one `storeContent` which is an array of all items i
             "icon_index": 0,
             "sheet_index": 0,
             "last_updated": "2020-07-02 at 14:03 (UTC)"
-        }
+        },
         "Download Universal-Updater.3dsx": [
             {
                 "file": "https://github.com/Universal-Team/Universal-Updater/releases/download/v2.5.1/Universal-Updater.3dsx",
