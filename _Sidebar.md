@@ -17,6 +17,4 @@
     - [promptMessage](promptMessage)
     - [rmdir](rmdir)
 - [Sprite sheet](sprite-sheet)
-
-### Examples
-- [UniStore](unistore-example)
+- [Example](unistore-example)
