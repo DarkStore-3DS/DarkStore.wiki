@@ -1,4 +1,4 @@
-The `copy` function has 3 parameters.
+The `copy` function has 3 parameters. It copies the `source` file to the `destination`.
 
 - `source` -> The file to copy
 - `destination` -> Where to copy to
