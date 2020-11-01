@@ -6,8 +6,8 @@ The `deleteFile` function has 2 parameters. It deletes the specified file.
 
 Example:
 ```json
-        {
-            "type": "deleteFile",
-            "file": "sdmc:/Universal-Updater.cia",
-            "message": "Delete unneded file."
-        }
+{
+    "type": "deleteFile",
+    "file": "sdmc:/Universal-Updater.cia",
+    "message": "Delete unneded file."
+}
