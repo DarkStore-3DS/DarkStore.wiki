@@ -4,7 +4,7 @@ The `deleteFile` function has 2 parameters. It deletes the specified file.
 
 `message` -> The Message while deleting.
 
-You can find an example here:
+Example:
 ```
         {
             "type": "deleteFile",
