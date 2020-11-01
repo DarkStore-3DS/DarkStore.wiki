@@ -7,7 +7,7 @@ Example:
 ```json
 {
     "type": "promptMessage",
-    "message": "Are you sure you want to do this?"
+    "message": "Are you sure you want to do this?",
     "count": 1
 }
 ```
