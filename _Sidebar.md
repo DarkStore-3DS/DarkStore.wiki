@@ -3,6 +3,7 @@
 - [storeContent](storeContent)
   - [Info](script-info)
   - [Scripts](scripts)
+    - [Path variables](path-variables)
     - [bootTitle](bootTitle)
     - [copy](copy)
     - [deleteFile](deleteFile)
