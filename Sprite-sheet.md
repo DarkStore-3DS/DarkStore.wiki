@@ -12,5 +12,5 @@ Where `0.png` and `1.png` are app icons in the same directory. The app icons sho
 
 You can then generate the t3x by running:
 ```bash
-tex3ds -i path/to/file.t3x -o path/to/file.t3x
+tex3ds -i path/to/file.t3s -o path/to/file.t3x
 ```
