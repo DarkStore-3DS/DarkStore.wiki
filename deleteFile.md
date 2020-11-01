@@ -1,4 +1,4 @@
-The Function `deleteFile` contains 2 Parameter.
+The `deleteFile` function has 2 parameters. It deletes the specified file.
 
 `file` -> The File, which should be deleted.
 
