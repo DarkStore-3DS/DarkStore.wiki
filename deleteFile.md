@@ -11,3 +11,4 @@ Example:
     "file": "sdmc:/Universal-Updater.cia",
     "message": "Delete unneded file."
 }
+```
