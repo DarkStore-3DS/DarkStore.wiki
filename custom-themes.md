@@ -28,7 +28,7 @@ Here is an example:
 ```
 
 ## Themes
-Here are some pre-made custom themes. Insert them within the outermost curly bracket layer of the file if you want to add them. (Don't forget to add a comma to the previous one)
+Here are some pre-made custom themes. Insert them within the outermost curly bracket layer of the file if you want to add them. (Don't forget to add a comma after the previous one)
 
 ### uwu color -r
 A theme made by Universal-Bot's random color generator.
