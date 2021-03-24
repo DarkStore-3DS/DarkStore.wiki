@@ -32,7 +32,7 @@ Here are some pre-made custom themes. Insert them within the outermost curly bra
 
 ### Sim2Editor Theme / Stack Theme
 By: StackZ
-> A theme based on [Sim2Editor](https://github.com/Universal-Team/Sim2Editor)
+> A theme based on [Sim2Editor](https://github.com/Universal-Team/Sim2Editor)'s 3DS version.
 
 ```json
 "Sim2Editor Theme / Stack Theme": {
