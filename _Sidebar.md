@@ -1,5 +1,6 @@
 ### App usage
 - TODO
+- [Custom themes](custom-themes)
 
 ### UniStore
 - [storeInfo](storeInfo)
