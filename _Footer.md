@@ -1,1 +1,1 @@
-Need help? Join our Discord server: [Universal-Server](https://universal-team.net/discord)
+Need help? Join our [Discord server](https://universal-team.net/discord) or create a [discussion](https://github.com/Universal-Team/Universal-Updater/discussions).
