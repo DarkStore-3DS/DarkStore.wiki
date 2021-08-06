@@ -6,7 +6,7 @@ The `downloadRelease` function has 4 parameters, and 1 optional one. It download
 
 `output` -> Where should the File be placed?
 
-*optional* `includePrereleases` -> `true / false`, defaults to false.
+*optional* `includePrereleases` -> `true` / `false`, defaults to `false`.
 
 `message` -> The Message which should be displayed while downloading.
 
