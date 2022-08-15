@@ -2,7 +2,7 @@
 - TODO
 - [Custom themes](custom-themes)
 
-### UniStore
+### Store
 - [storeInfo](storeInfo)
 - [storeContent](storeContent)
   - [Info](script-info)
@@ -23,4 +23,3 @@
     - [skip](skip)
 - [Sprite sheet](sprite-sheet)
 - [Example](unistore-example)
-- [Updating UniStore (2 to 3)](Updating-UniStore-%282-to-3%29)
