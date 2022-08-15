@@ -14,10 +14,10 @@ Example:
 ```json
 {
     "type": "downloadRelease",
-    "repo": "Universal-Team/Universal-Updater",
-    "file": "Universal-Updater.cia",
-    "output": "sdmc:/Universal-Updater.cia",
+    "repo": "DarkStore-3DS/DarkStore",
+    "file": "DarkStore.cia",
+    "output": "sdmc:/DarkStore.cia",
     "includePrereleases": false,
-    "message": "Downloading Universal-Updater.cia"
+    "message": "Downloading DarkStore.cia"
 }
 ```

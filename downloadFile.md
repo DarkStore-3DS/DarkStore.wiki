@@ -10,8 +10,8 @@ Example:
 ```json
 {
     "type": "downloadFile",
-    "file": "https://github.com/Universal-Team/extras/raw/master/builds/Universal-Updater/Universal-Updater.cia",
-    "output": "sdmc:/Universal-Updater.cia",
-    "message": "Downloading Universal-Updater.cia"
+    "file": "https://github.com/DarkStore-3DS/extras/raw/master/builds/DarkStore/DarkStore.cia",
+    "output": "sdmc:/DarkStore.cia",
+    "message": "Downloading DarkStore.cia"
 }
 ```

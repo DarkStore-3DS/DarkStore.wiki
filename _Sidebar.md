@@ -22,4 +22,4 @@
     - [rmdir](rmdir)
     - [skip](skip)
 - [Sprite sheet](sprite-sheet)
-- [Example](unistore-example)
+- [Example](store-example)

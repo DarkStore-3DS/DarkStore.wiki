@@ -2,6 +2,7 @@
 
 The first menu from the sidebar is the EntryInfo.
 
+# TODO Fix Image Link
 ![](https://github.com/Universal-Team/Universal-Updater/blob/master/screenshots/EntryInfo.png)
 
 See some Information about the current selected app.
@@ -18,6 +19,7 @@ See some Information about the current selected app.
 
 The second menu from the sidebar is the DownloadList.
 
+# TODO Fix Image Link
 ![](https://github.com/Universal-Team/Universal-Updater/blob/master/screenshots/DownloadList.png)
 
 Execute the download entries of a selected app.
@@ -35,6 +37,7 @@ Execute the download entries of a selected app.
 
 The third menu from the sidebar is the Search and Filters menu.
 
+# TODO Fix Image Link
 ![](https://github.com/Universal-Team/Universal-Updater/blob/master/screenshots/SearchMenu.png)
 
 Search for a specific app.. or filter for your markings.
@@ -52,6 +55,7 @@ Search for a specific app.. or filter for your markings.
 
 The fourth menu from the sidebar is the Sorting menu.
 
+# TODO Fix Image Link
 ![](https://github.com/Universal-Team/Universal-Updater/blob/master/screenshots/SortMenu.png)
 
 Sort for Title, Author and last-updated in Ascending or Descending.. and change the Top Style Menu from a Grid to List.
@@ -65,10 +69,10 @@ Sort for Title, Author and last-updated in Ascending or Descending.. and change 
 # Settings
 
 The fifth menu from the sidebar are the Settings.
-
+# TODO Fix Image Link
 ![](https://github.com/Universal-Team/Universal-Updater/blob/master/screenshots/SettingsMenu.png)
 
-Change the Language, switch the UniStore and some other things.
+Change the Language, switch the Store and some other things.
 
 ## Controls
 | Control            | Description                 |

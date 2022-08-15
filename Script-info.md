@@ -1,13 +1,13 @@
-Each item in the UniStore must have one `info` section, here is an example and explanation:
+Each item in the Store must have one `info` section, here is an example and explanation:
 
 ```json
 "info": {
-    "title": "Universal-Updater",
-    "author": "Universal-Team",
-    "version": "v2.5.1",
+    "title": "DarkStore",
+    "author": "Dark98",
+    "version": "v1.2.3",
     "category": ["utility"],
     "console": ["3DS"],
-    "description": "A multiapp, JSON script-based updater for Nintendo 3DS",
+    "description": "A Preservation Based Downloader",
     "license": "gpl-3.0",
     "icon_index": 0,
     "sheet_index": 0,

@@ -1,21 +1,21 @@
 After the `info` section you can have as many scripts as you want for each app, they consist of a name, then an array of functions, for info on functions see the pages below this one in the sidebar.
 
 ```json
-"Download Universal-Updater.cia": [
+"Download DarkStore.cia": [
     {
-        "file": "https://github.com/Universal-Team/Universal-Updater/releases/download/v2.5.1/Universal-Updater.cia",
-        "message": "Downloading Universal-Updater.cia...",
-        "output": "sdmc:/Universal-Updater.cia",
+        "file": "https://github.com/DarkStore-3DS/DarkStore/releases/download/v1.2.3/DarkStore.cia",
+        "message": "Downloading DarkStore.cia...",
+        "output": "sdmc:/DarkStore.cia",
         "type": "downloadFile"
     },
     {
-        "file": "/Universal-Updater.cia",
-        "message": "Installing Universal-Updater.cia...",
+        "file": "/DarkStore.cia",
+        "message": "Installing DarkStore.cia...",
         "type": "installCia"
     },
     {
-        "file": "sdmc:/Universal-Updater.cia",
-        "message": "Deleting Universal-Updater.cia.",
+        "file": "sdmc:/DarkStore.cia",
+        "message": "Deleting DarkStore.cia.",
         "type": "deleteFile"
     }
 ]

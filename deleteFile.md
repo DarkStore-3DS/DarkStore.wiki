@@ -8,7 +8,7 @@ Example:
 ```json
 {
     "type": "deleteFile",
-    "file": "sdmc:/Universal-Updater.cia",
+    "file": "sdmc:/DarkStore.cia",
     "message": "Delete unneded file."
 }
 ```

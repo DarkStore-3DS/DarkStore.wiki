@@ -6,5 +6,5 @@ You can find an example here:
 ```
     {
         "type": "mkfile",
-        "file": "sdmc:/3ds/Universal-Updater/Test.txt"
+        "file": "sdmc:/3ds/DarkStore/Test.txt"
     }

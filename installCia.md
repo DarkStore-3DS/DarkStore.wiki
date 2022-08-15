@@ -8,7 +8,7 @@ Example
 ```json
 {
     "type": "installCia",
-    "file": "sdmc:/Universal-Updater.cia",
+    "file": "sdmc:/DarkStore.cia",
     "message": "Installing the Cia..."
 }
 ```

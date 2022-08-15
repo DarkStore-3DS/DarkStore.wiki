@@ -1,4 +1,4 @@
-UniStores can have a sprite sheet to have icons for the apps, this need to be in `.t3x` format which can be generated with devkitPro's `tex3ds`.
+Stores can have a sprite sheet to have icons for the apps, this need to be in `.t3x` format which can be generated with devkitPro's `tex3ds`.
 
 To make the `.t3x` file you will need a `.t3s` file and image files. The `.t3s` should contain something like:
 ```t3s
